@@ -7,4 +7,3 @@ gradlew
 gradlew.bat
 gradle.properties
 build
-!app/build/distributions/
