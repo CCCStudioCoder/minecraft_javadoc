@@ -1,0 +1,30 @@
+plugins {
+    id 'application'
+    id 'java'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation libs.junit.jupiter
+
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+    implementation libs.guava
+}
+
+application {
+    mainClass = 'com.cccstudio.minecraft_javadoc.MinecraftJavadoc'
+}
+
+tasks.named('run') {
+    doFirst {
+        println "Running main class: ${application.mainClass}"
+    }
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+}

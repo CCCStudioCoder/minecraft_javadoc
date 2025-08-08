@@ -1,0 +1,1 @@
+package com.cccstudio.minecraft_javadoc;

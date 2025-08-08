@@ -1,0 +1,10 @@
+.idea
+settings.gradle
+# Ignore Gradle project-specific cache directory
+.gradle
+gradle
+gradlew
+gradlew.bat
+gradle.properties
+# Ignore Gradle build output directory
+build
